@@ -588,7 +588,7 @@ function App() {
                         Oper ponsel kepada pasangan bicara jika sudah memilih pertanyaan dan menjawab pada setiap ronde
                     </p>
                     <p className="text-sm text-rose-600 text-center">
-                        Tips: cari sebanyak mungkin momen "me too" untuk lebih dekat satu sama lain
+                        Tips: percakapan diwajibkan mulai dari light dan transisi ke personal hingga deep
                     </p>
                 </div>
             )}
